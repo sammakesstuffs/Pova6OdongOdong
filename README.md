@@ -135,6 +135,6 @@ src/com/povalights/
 
 ## Notes
 
-- Tested target: Tecno Pova 6 (LI7, MT6789) on Android 15 GSI with KernelSU.
+- Tested target: Tecno Pova 6 (LI7, MT6789) on InfinityX 2.9 Android 15 GSI with KernelSU.
 - Only for the Pova 6's AW20216 light bar; other phones will not work.
 - Brightness slider sets the LED current. Stock firmware uses about 19–26; go higher with care.
