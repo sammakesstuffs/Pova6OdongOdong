@@ -110,7 +110,13 @@ public final class Glass {
         LinearLayout r = new LinearLayout(c);
         r.setGravity(Gravity.CENTER_VERTICAL);
         r.setMinimumHeight(px(40));
-        r.addView(left, new LinearLayout.LayoutParams(0, -2, 1));
+        if ("popup".equals(left.getTag())) {
+            // pickers keep their natural width so the chevron sits right after the text
+            r.addView(left, new LinearLayout.LayoutParams(-2, -2));
+            r.addView(new View(c), new LinearLayout.LayoutParams(0, 1, 1));
+        } else {
+            r.addView(left, new LinearLayout.LayoutParams(0, -2, 1));
+        }
         if (right != null) r.addView(right);
         return r;
     }
@@ -209,7 +215,8 @@ public final class Glass {
         v.setTextColor(BLUE);
         v.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         v.setTextSize(android.util.TypedValue.COMPLEX_UNIT_PX, px(17));
-        v.setPadding(0, px(10), px(20), px(10));
+        v.setPadding(0, px(10), px(22), px(10));
+        v.setTag("popup");
         return v;
     }
 

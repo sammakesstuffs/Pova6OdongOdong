@@ -3,7 +3,11 @@
 Brings the Tecno Pova 6's rear "Dynamic Light" LED bar back to life on AOSP / GSI ROMs
 (and any ROM that dropped Tecno's light app). Needs **root** (KernelSU / Magisk).
 
-Version **1.0**
+Version **1.0.1**
+
+<p align="center">
+  <img src="docs/screenshot.jpg" alt="Pova 6 Odong Odong main screen in Loop mode, with the live light-bar preview" width="320">
+</p>
 
 ## Features
 
@@ -109,6 +113,7 @@ su
 ```
 AndroidManifest.xml
 build.sh                 build script
+docs/screenshot.jpg      screenshot used in this README
 res/                     icons, tile icon
 assets/povaled           LED helper binary (arm64)
 assets/stockfx.json      decoded stock effect timelines
